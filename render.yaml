@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: example-frontend
+    env: docker
+    dockerfilepath: ./example-frontend/Dockerfile
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 5000
+  - type: web
+    name: example-backend
+    env: docker
+    dockerfilePath: ./example-backend/Dcokerfile
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 8080
